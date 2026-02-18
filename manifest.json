@@ -1,0 +1,17 @@
+{
+  "name": "NRR Construction System",
+  "short_name": "NRR System",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c1e35",
+  "theme_color": "#0c1e35",
+  "description": "Salary Management System for Construction Workers",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
